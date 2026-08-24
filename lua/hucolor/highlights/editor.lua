@@ -69,7 +69,7 @@ M.load = function()
 		DashboardShortCut = { fg = hucolor.orange },
 		DashboardHeader = { fg = hucolor.blue },
 		DashboardCenter = { fg = hucolor.blue_bright },
-		DashboardFooter = { fg = hucolor.green, style = style.italic },
+		DashboardFooter = { fg = hucolor.green },
 	}
 
 	-- 背景选项

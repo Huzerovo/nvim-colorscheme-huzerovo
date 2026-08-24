@@ -115,8 +115,8 @@ require('headlines').setup {
 | `hucolor_disable_background`        | `false` | 不设置背景色，使用终端背景                             |
 | `hucolor_cursorline_transparent`    | `false` | cursorline 背景透明                                    |
 | `hucolor_enable_sidebar_background` | `false` | 单独启用侧栏背景（配合上项）                           |
-| `hucolor_italic`                    | `true`  | 斜体（注释/关键字/函数）                               |
-| `hucolor_bold`                      | `true`  | 粗体                                                   |
+| `hucolor_italic`                    | `true`  | 斜体（注释）                               |
+| `hucolor_bold`                      | `true`  | 粗体（函数）                                                 |
 | `hucolor_uniform_diff_background`   | `false` | diff 使用统一底色而非 reverse                          |
 
 ## 许可
